@@ -15,4 +15,4 @@ print()
 [find me here :)](https://github.com/mehran-aria)
 ___
 ## image
-![pic](https://octodex.github.com/images/minion.png)
+![new pic](images/minion.jpg)
